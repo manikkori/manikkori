@@ -1,20 +1,3 @@
-
-<p align="center">
-  <a href="https://manik-og.vercel.app" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-Live_Now-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
-  </a>
-  <a href="https://linkedin.com/in/manik-kori" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:manikkori697@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Drop_a_Line-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-</p>
-
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38B2AC&center=true&vCenter=true&width=600&lines=Full+Stack+MERN+Developer;Building+Scalable+Web+Applications;Exploring+AI+Integrations;Always+Learning+New+Tech!" alt="Typing SVG" />
-</div>
-
 <!--stats -->
 <table align="center" width="100%">
   <tr>
@@ -34,6 +17,23 @@
     </td>
   </tr>
 </table>
+
+<p align="center">
+  <a href="https://manik-og.vercel.app" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-Live_Now-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+  </a>
+  <a href="https://linkedin.com/in/manik-kori" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:manikkori697@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Drop_a_Line-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+</p>
+
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38B2AC&center=true&vCenter=true&width=600&lines=Full+Stack+MERN+Developer;Building+Scalable+Web+Applications;Exploring+AI+Integrations;Always+Learning+New+Tech!" alt="Typing SVG" />
+</div>
+
 
 ---
 
